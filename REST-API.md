@@ -301,7 +301,7 @@ Retorna os dados do itinerário referente à linha descrita em ```line```.
   <tr>
     <td>spots</td>
     <td>PontoItinerário[]</td>
-    <td>Lista de pontos de localizados ao longo do trajeto do itinerário.</td>
+    <td>Lista de pontos localizados ao longo do trajeto do itinerário.</td>
   </tr>
 </table>
 
@@ -441,5 +441,78 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
   <tr>
     <td><b>Saída</b></td>
     <td>Onibus[]</td>
+  </tr>
+</table>
+
+
+###/v3/busstop/:line
+
+Realiza a busca pelos pontos de parada dos ônibus filtrada pela linha contida no trecho representado por ```line``` na URI.
+
+<table>
+  <tr>
+    <th colspan="3" align="left">PontoOnibus</th>
+  </tr>
+  <tr>
+    <td><b>Chave</b></td>
+    <td><b>Tipo</b></td>
+    <td><b>Conteúdo</b></td>
+  </tr>
+  <tr>
+    <td>line</td>
+    <td>String</td>
+    <td>Código da linha do ônibus. Pode conter letras e números</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>String</td>
+    <td>Descrição do itinerário da linha.</td>
+  </tr>
+  <tr>
+    <td>agency</td>
+    <td>String</td>
+    <td>Nome da agência responsável pela linha.</td>
+  </tr>
+  <tr>
+    <td>spots</td>
+    <td>PontoParada[]</td>
+    <td>Lista de pontos localizados ao longo do trajeto do itinerário.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="3" align="left">PontoParada</th>
+  </tr>
+  <tr>
+    <td><b>Chave</b></td>
+    <td><b>Tipo</b></td>
+    <td><b>Conteúdo</b></td>
+  </tr>
+  <tr>
+    <td>latitude</td>
+    <td>Double</td>
+    <td>Valor decimal da latitude onde se encontra o dado.</td>
+  </tr>
+  <tr>
+    <td>longitude</td>
+    <td>Double</td>
+    <td>Valor decimal da longitude onde se encontra o dado.</td>
+  </tr>
+  <tr>
+    <td>sequential</td>
+    <td>Integer</td>
+    <td>Número identificador de sequência ordenada de modo ascendente.</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><b>Entrada</b></td>
+    <td>Código da linha</td>
+  </tr>
+  <tr>
+    <td><b>Saída</b></td>
+    <td>PontoOnibus</td>
   </tr>
 </table>
