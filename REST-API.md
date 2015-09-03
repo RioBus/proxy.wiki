@@ -436,7 +436,7 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
   </tr>
   <tr>
     <td><b>Header</b></td>
-    <td>user-agent - identificador do cliente que está fazendo a requisição</td>
+    <td>userAgent - identificador do cliente que está fazendo a requisição</td>
   </tr>
   <tr>
     <td><b>Saída</b></td>
