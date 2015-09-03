@@ -435,10 +435,6 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
     <td>Lista de linhas ou códigos de carros separados por vírgula</td>
   </tr>
   <tr>
-    <td><b>Header</b></td>
-    <td>userAgent - identificador do cliente que está fazendo a requisição</td>
-  </tr>
-  <tr>
     <td><b>Saída</b></td>
     <td>Onibus[]</td>
   </tr>
