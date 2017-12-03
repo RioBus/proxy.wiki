@@ -175,7 +175,7 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
 </table>
 
 
-###/v3/busstop/:line
+###/v3/bus/stop/:line
 
 Realiza a busca pelos pontos de parada dos ônibus filtrada pela linha contida no trecho representado por ```line``` na URI.
 
