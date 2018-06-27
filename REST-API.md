@@ -1,10 +1,10 @@
 A API de acesso aos dados pode ser acessada pelos endereços web iniciados em [http://rest.riob.us](http://rest.riob.us)
 
-#Endereços
+# Endereços
 
-##API v3
+## API v3
 		
-###/v3/itinerary/:line
+### /v3/itinerary/:line
 
 Retorna os dados do itinerário referente à linha descrita em ```line```.
 
@@ -76,7 +76,7 @@ Retorna os dados do itinerário referente à linha descrita em ```line```.
   </tr>
 </table>
 
-###/v3/itinerary
+### /v3/itinerary
 
 Retorna uma lista com todos as linhas e as descrições de seus itinerários.
 
@@ -108,7 +108,7 @@ Retorna uma lista com todos as linhas e as descrições de seus itinerários.
   </tr>
 </table>
 
-###/v3/search/:data
+### /v3/search/:data
 
 Realiza a busca filtrada pelo dados contido no trecho representado por ```data``` na URI.
 
@@ -175,7 +175,7 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
 </table>
 
 
-###/v3/bus/stop/:line
+### /v3/bus/stop/:line
 
 Realiza a busca pelos pontos de parada dos ônibus filtrada pela linha contida no trecho representado por ```line``` na URI.
 
@@ -247,9 +247,9 @@ Realiza a busca pelos pontos de parada dos ônibus filtrada pela linha contida n
   </tr>
 </table>
 
-##API v2 (depreciado)
+## API v2 (depreciado)
 
-###/v2/search (depreciado)
+### /v2/search (depreciado)
 
 Retorna uma lista com todos os ônibus acompanhados pelo serviço e fornecidos na última coleta de dados.
 
@@ -311,7 +311,7 @@ Retorna uma lista com todos os ônibus acompanhados pelo serviço e fornecidos n
   </tr>
 </table>
 
-###/v2/itinerary/:line (depreciado)
+### /v2/itinerary/:line (depreciado)
 
 Retorna uma lista de dados do itinerário referente à linha descrita em ```line```.
 
@@ -372,7 +372,7 @@ Retorna uma lista de dados do itinerário referente à linha descrita em ```line
   </tr>
 </table>
 
-###/v2/search/:platformId/:data (depreciado)
+### /v2/search/:platformId/:data (depreciado)
 
 Realiza a busca filtrada pelo dados contido no trecho representado por ```data``` na URI. O campo ```platformId``` é um identificador de plataforma.
 
@@ -468,7 +468,7 @@ Realiza a busca filtrada pelo dados contido no trecho representado por ```data``
 </table>
 
 
-###/v2/log/dataprovider/:lines
+### /v2/log/dataprovider/:lines
 
 Retorna um trecho do log de execução do serviço que coleta os dados no servidor externo, limitado pelo número de linhas definido em ```lines```.
 
@@ -483,7 +483,7 @@ Retorna um trecho do log de execução do serviço que coleta os dados no servid
   </tr>
 </table>
 
-###/v2/log/runtime/:lines
+### /v2/log/runtime/:lines
 
 Retorna um trecho do log de tempo de execução das operações do servidor, limitado pelo número de linhas definido em ```lines```.
 
@@ -498,7 +498,7 @@ Retorna um trecho do log de tempo de execução das operações do servidor, lim
   </tr>
 </table>
 
-###/v2/log/server/:lines
+### /v2/log/server/:lines
 
 Retorna um trecho do log de execução das operações do servidor, limitado pelo número de linhas definido em ```lines```.
 
